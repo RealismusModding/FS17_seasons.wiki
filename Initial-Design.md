@@ -1,4 +1,4 @@
-Please comment and add more features that we can discuss. This will be the initial brain storming page. Each of these features, or epics will be created as a project, or a milestone. We can think of a collection of "issues" to form part of a milestone, which forms a part of project. Check out projects for an example. Once we have some sort of a frame work and the basics defined, I can convert these into issues as todos and it's easier to discuss them using the comments feature. 
+Please comment and add more features that we can discuss. Each of these features will be created as a project, or a milestone, depending on how large the feature is. We can think of a collection of "issues" to form part of a milestone, which forms a part of project. Check out projects for an example. Once we have some sort of a frame work and the basics defined, I can convert these into issues as todos and it's easier to discuss them using the comments feature. 
 
 Thinking about this further, it will probably be easier to have these as the initial issues, because the comment feature gives far more readability
 
@@ -32,6 +32,7 @@ https://github.com/theSeb1979/FS17_seasons/issues/6
 ## Other things
 
 Check out issues under analysis label for discussion of mod conflicts and the impacts on the game's economy. 
+
 
 
 
