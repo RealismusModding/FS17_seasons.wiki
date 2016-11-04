@@ -47,6 +47,8 @@ https://gdn.giants-software.com/documentation_scripting.php?version=script&categ
 
 Normally you would overwrite that, but I have no idea how to do this in Lua/FS and I am not sure if it's possible. It may not be, since there are no mods that do it. 
 
+* Same theme as above (economy), reduce vehicle daily maintenance costs. The repairVehicles mod is an excellent example of what can be done. Ideally, in my opinion, there should be no daily maintenance cost, only a service every x amount of hours. 
+
 
 
 
