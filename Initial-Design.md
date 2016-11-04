@@ -10,9 +10,9 @@ Something should likely be built in to notify the player as to which season they
 
 **Seb:** Need to decide the initial design of this as discussed. Two options that I see
 
-Setting growth initially and let the growth dictate the cycle. For example, could set the season length based on a calculation using the growth cycle, or could check the growth every hour, or whatever, and decide to skip to the next season
+1. Setting growth initially and let the growth dictate the cycle. For example, could set the season length based on a calculation using the growth cycle, or could check the growth every hour, or whatever, and decide to skip to the next season
 
-Have a set period for a season (configurable). Based on an initial table of fruit seeding and growth times. Then force the growth to comply with the season and change it accordingly as the game clock progresses. This seems more technically challenging, but looks like a far more elegant solution.  In the update (or maybe updatetick?) we could have code which basically sleeps for 60 minutes, wakes up, checks growth and manipulates it as appropriate and then goes back to sleep. 
+1. Have a set period for a season (configurable). Based on an initial table of fruit seeding and growth times. Then force the growth to comply with the season and change it accordingly as the game clock progresses. This seems more technically challenging, but looks like a far more elegant solution.  In the update (or maybe updatetick?) we could have code which basically sleeps for 60 minutes, wakes up, checks growth and manipulates it as appropriate and then goes back to sleep. 
 
 ## Implement straw swaths for soybean and canola (FP: High)
 
