@@ -22,6 +22,10 @@ Something should likely be built in to notify the player as to which season they
 
 **Seb:** Looks pretty easy to do, but need some real life info on this
 
+## Prevent harvesters and seeders from working in the wrong season (FP: Medium)
+
+When you try to harvest during rain, a message appears that you cannot do it. I see a simple implementation similar to that. Detect what the player is doing and then prevent the action. A more complicated solution: allow the player to do it, and make crops fail. This will be heavily dependent on how we implement the crop cycle / growth length, so should be parked for now. 
+
 ## Weather (FP: Low / Medium)
 
 Messing around with visual effects to show seasons - **Seb:** I see this as a low priority for now (FP: Low)
