@@ -1,4 +1,4 @@
-Please comment and add more features that we can discuss. This will be the initial brain storming page. Each of these features, or epics will be created as a project. Check out projects for an example. Once we have some sort of a frame work and the basics defined, I can convert these into issues as todos and it's easier to discuss them using the comments feature.
+Please comment and add more features that we can discuss. This will be the initial brain storming page. Each of these features, or epics will be created as a project, or a milestone. We can think of a collection of "issues" to form part of a milestone, which forms a part of project. Check out projects for an example. Once we have some sort of a frame work and the basics defined, I can convert these into issues as todos and it's easier to discuss them using the comments feature. N
 
 ### Suggested Feature Priorities
 
@@ -24,7 +24,7 @@ Something should likely be built in to notify the player as to which season they
 
 ## Modify straw swaths output for barley and wheat to match real life (FP: Medium)
 
-**Seb:** Looks pretty easy to do, but need some real life info on this
+**Seb:** Looks pretty easy to do, but need some real life info on this. 
 
 ## Prevent harvesters and seeders from working in the wrong season (FP: Medium)
 
