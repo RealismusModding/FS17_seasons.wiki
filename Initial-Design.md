@@ -1,4 +1,4 @@
-Please comment and add more features that we can discuss. This will be the initial brain storming page. Each of these features, or epics will be created as a project, or a milestone. We can think of a collection of "issues" to form part of a milestone, which forms a part of project. Check out projects for an example. Once we have some sort of a frame work and the basics defined, I can convert these into issues as todos and it's easier to discuss them using the comments feature. N
+Please comment and add more features that we can discuss. This will be the initial brain storming page. Each of these features, or epics will be created as a project, or a milestone. We can think of a collection of "issues" to form part of a milestone, which forms a part of project. Check out projects for an example. Once we have some sort of a frame work and the basics defined, I can convert these into issues as todos and it's easier to discuss them using the comments feature. 
 
 ### Suggested Feature Priorities
 
