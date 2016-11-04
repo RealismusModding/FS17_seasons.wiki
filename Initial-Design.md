@@ -1,11 +1,25 @@
+### Suggested Feature Priorities
+
+Urgent, High, Medium, Low
+
 ## Crop Cycles and Season Length
 
-Akuenzi: We're working on this crop growth thing at the moment.  Right now it sets the growth cycle ONCE for all crops.  Is there any reason we couldn't set this mod up to change the growth cycles during the game?  With a counter of some type thrown in there, it seems like a way could be found to get the grass to grow at the right times... or the growth times could even be elongated over the designated 'winter' time, and then be adjusted when spring hits.
+**Akuenzi:** We're working on this crop growth thing at the moment.  Right now it sets the growth cycle ONCE for all crops.  Is there any reason we couldn't set this mod up to change the growth cycles during the game?  With a counter of some type thrown in there, it seems like a way could be found to get the grass to grow at the right times... or the growth times could even be elongated over the designated 'winter' time, and then be adjusted when spring hits.
 
 Something should likely be built in to notify the player as to which season they are in at any given time.  I suppose it could even be linked up with a 'real' year if you wanted.  Maybe a 'day' in Farming Sim could be treated the same as 1 week in real life?  That'd be 52 days for a complete cycle.  The specific day could even be chosen at random within a particular week to make it look more 'normal.'  And the crops could be timed with it...
 
-Seb: Need to decide the initial design of this as discussed. Two options that I see
+**Seb:** Need to decide the initial design of this as discussed. Two options that I see
+
 Setting growth initially and let the growth dictate the cycle. For example, could set the season length based on a calculation using the growth cycle, or could check the growth every hour, or whatever, and decide to skip to the next season
+
 Have a set period for a season (configurable). Based on an initial table of fruit seeding and growth times. Then force the growth to comply with the season and change it accordingly as the game clock progresses. This seems more technically challenging, but looks like a far more elegant solution.  In the update (or maybe updatetick?) we could have code which basically sleeps for 60 minutes, wakes up, checks growth and manipulates it as appropriate and then goes back to sleep. 
+
+## Weather
+
+Messing around with visual effects to show seasons - Seb: I see this as a low priority for now (FP: Low)
+
+Akuenzi: Maybe it's impractical to have snow fall... but it might be possible to make things feel a bit more chilly by changing the background.  Maybe even the temperatures could be messed with to make them appear more accurate. Seb: Will need to dive into the game to see if we can manipulate the temperatures. Higher priority than visual effects (FP: Medium)
+
+
 
 
