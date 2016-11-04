@@ -1,4 +1,4 @@
-Please comment and add more features that we can discuss. This will be the initial brain storming page. Each of these features, or epics will be created as a project. Check out projects for an example.
+Please comment and add more features that we can discuss. This will be the initial brain storming page. Each of these features, or epics will be created as a project. Check out projects for an example. Once we have some sort of a frame work and the basics defined, I can convert these into issues as todos and it's easier to discuss them using the comments feature.
 
 ### Suggested Feature Priorities
 
@@ -40,7 +40,7 @@ Something should likely be built in to notify the player as to which season they
 
 **Seb:**
 * How do we not conflict with Soil Mod? No idea right now
-* Need to consider the effect this will have on the game's economy. If a player cannot sow and harvest all in one day, this will make the game unplayable without cheating in my opinion. I have tried figuring out how to reduce the AI worker wages and I cannot do it. It's all in AIVehicle specialization. 
+* Need to consider the effect this will have on the game's economy. If a player cannot sow and harvest all in one day and with the addition of long crop growth cycles, this will make the game unplayable without cheating in my opinion. I have tried figuring out how to reduce the AI worker wages and I cannot do it. It's all in AIVehicle specialization. 
 
 self.pricePerMS = Utils.getNoNil(getXMLFloat(self.xmlFile, "vehicle.ai.pricePerHour"), 2000)/60/60/1000;
 https://gdn.giants-software.com/documentation_scripting.php?version=script&category=70&class=1546#load21532
