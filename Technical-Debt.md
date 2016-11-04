@@ -1,7 +1,7 @@
-Technical Debt
 
-|Number|File|Function|Description|
-|---|---|---|---|
-|1|fixFruit.lua|loadmap(name)|Remove magic values when creating swaths|
-|   |   |   |   |
-|   |   |   |   |
+
+|Number|File|Function|Description|Assigned To|Done?|
+|---|---|---|---|---|---|
+|1|fixFruit.lua|loadmap(name)|Remove magic values when creating swaths|Seb||
+|||||||
+|||||||
