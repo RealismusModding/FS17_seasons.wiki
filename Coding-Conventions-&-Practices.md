@@ -4,15 +4,16 @@ This basically becomes a list of tasks that anyone can pick up when they feel li
 
     Example:
     SomeClass.DoSomething(onThisObject, 10)
-    -- 10  is a magic value. If another person comes to read the code, it will be hard to understand what the hell 10 is.
+    -- 10  is a magic value. If another person comes to read the code, 
+    -- it will be hard to understand what the hell 10 is.
 
-    So this should be fixed to
+    -- So this should be fixed to
 
     local howManyTimes = 10
     SomeClass.DoSomething(onThisObject,howManyTimes)
 
 
-On this subject, in terms of coding practice, I would like to stay away from poorly named variables. There is nothing wrong with long and descriptive variable names. Instead of k,v, enum, j and whatever, use descriptive terms so that it’s easy to see what the code is iterating through.
+On this subject, in terms of coding practice, I would like to stay away from poorly named variables. There is nothing wrong with long and descriptive variable names. Instead of k,v, enum, j and whatever, use descriptive terms so that it’s easy to see what the code is doing.
 
 
     Example:
