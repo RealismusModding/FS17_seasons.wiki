@@ -2,7 +2,7 @@
 
 Urgent, High, Medium, Low
 
-## Crop Cycles and Season Length
+## Crop Cycles and Season Length (FP: Urgent)
 
 **Akuenzi:** We're working on this crop growth thing at the moment.  Right now it sets the growth cycle ONCE for all crops.  Is there any reason we couldn't set this mod up to change the growth cycles during the game?  With a counter of some type thrown in there, it seems like a way could be found to get the grass to grow at the right times... or the growth times could even be elongated over the designated 'winter' time, and then be adjusted when spring hits.
 
@@ -14,11 +14,19 @@ Setting growth initially and let the growth dictate the cycle. For example, coul
 
 Have a set period for a season (configurable). Based on an initial table of fruit seeding and growth times. Then force the growth to comply with the season and change it accordingly as the game clock progresses. This seems more technically challenging, but looks like a far more elegant solution.  In the update (or maybe updatetick?) we could have code which basically sleeps for 60 minutes, wakes up, checks growth and manipulates it as appropriate and then goes back to sleep. 
 
-## Weather
+## Implement straw swaths for soybean and canola (FP: High)
 
-Messing around with visual effects to show seasons - Seb: I see this as a low priority for now (FP: Low)
+**Seb:** I’ve added a straw swath to canola and it’s dropping onto the ground from the harvester. I can pick it up. But the animation of it coming out of the harvester is missing. The swath just appears after the harvester, which looks quite disconcerting. Further investigation is required. 
 
-Akuenzi: Maybe it's impractical to have snow fall... but it might be possible to make things feel a bit more chilly by changing the background.  Maybe even the temperatures could be messed with to make them appear more accurate. Seb: Will need to dive into the game to see if we can manipulate the temperatures. Higher priority than visual effects (FP: Medium)
+## Modify straw swaths output for barley and wheat to match real life
+
+**Seb:** Looks pretty easy to do, but need some real life info on this
+
+## Weather (FP: Low / Medium)
+
+Messing around with visual effects to show seasons - **Seb:** I see this as a low priority for now (FP: Low)
+
+**Akuenzi:** Maybe it's impractical to have snow fall... but it might be possible to make things feel a bit more chilly by changing the background.  Maybe even the temperatures could be messed with to make them appear more accurate. Seb: Will need to dive into the game to see if we can manipulate the temperatures and rain probability. Higher priority than visual effects (FP: Medium)
 
 
 
