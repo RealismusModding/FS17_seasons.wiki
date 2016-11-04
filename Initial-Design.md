@@ -1,8 +1,10 @@
+Please comment and add more features that we can discuss. This will be the initial brain storming page. 
+
 ### Suggested Feature Priorities
 
 Urgent, High, Medium, Low
 
-The priorities below are suggested, nothing in stone. Please comment and more features that we can discuss. 
+The priorities below are suggested, nothing in stone. 
 
 ## Crop Cycles and Season Length (FP: Urgent)
 
