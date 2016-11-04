@@ -2,7 +2,7 @@
 
 Urgent, High, Medium, Low
 
-The priorities below are suggested, nothing in stone. Please comment. 
+The priorities below are suggested, nothing in stone. Please comment and more features that we can discuss. 
 
 ## Crop Cycles and Season Length (FP: Urgent)
 
