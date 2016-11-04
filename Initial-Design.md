@@ -1,4 +1,4 @@
-Please comment and add more features that we can discuss. This will be the initial brain storming page. 
+Please comment and add more features that we can discuss. This will be the initial brain storming page. Each of these features, or epics will be created as a project. Check out projects for an example.
 
 ### Suggested Feature Priorities
 
