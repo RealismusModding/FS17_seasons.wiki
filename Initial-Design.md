@@ -33,7 +33,7 @@ https://github.com/theSeb1979/FS17_seasons/issues/6
 
 Check out issues under analysis label for discussion of mod conflicts and the impacts on the game's economy. 
 
-
+https://github.com/theSeb1979/FS17_seasons/issues?utf8=%E2%9C%93&q=label%3A%22analysis%22%20
 
 
 
