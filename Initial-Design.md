@@ -46,7 +46,7 @@ self.pricePerMS = Utils.getNoNil(getXMLFloat(self.xmlFile, "vehicle.ai.pricePerH
 
 https://gdn.giants-software.com/documentation_scripting.php?version=script&category=70&class=1546#load21532
 
-Normally you would overwrite that, but I have no idea how to do this in Lua/FS and I am not sure if it's possible. It may not be, since there are no mods that do it. 
+Normally you would overwrite that, but I have no idea how to do this in Lua/FS and I am not sure if it's possible. It may not be, since there are no mods that do it. I have spent time trying to figure this out and I am none the wiser. 
 
 * Same theme as above (economy), reduce vehicle daily maintenance costs. The repairVehicles mod is an excellent example of what can be done. Ideally, in my opinion, there should be no daily maintenance cost, only a service every x amount of hours. 
 
