@@ -43,6 +43,7 @@ Something should likely be built in to notify the player as to which season they
 * Need to consider the effect this will have on the game's economy. If a player cannot sow and harvest all in one day and with the addition of long crop growth cycles, this will make the game unplayable without cheating in my opinion. I have tried figuring out how to reduce the AI worker wages and I cannot do it. It's all in AIVehicle specialization. 
 
 self.pricePerMS = Utils.getNoNil(getXMLFloat(self.xmlFile, "vehicle.ai.pricePerHour"), 2000)/60/60/1000;
+
 https://gdn.giants-software.com/documentation_scripting.php?version=script&category=70&class=1546#load21532
 
 Normally you would overwrite that, but I have no idea how to do this in Lua/FS and I am not sure if it's possible. It may not be, since there are no mods that do it. 
