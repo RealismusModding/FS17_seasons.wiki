@@ -23,7 +23,7 @@ https://github.com/theSeb1979/FS17_seasons/issues/5
 
 ## Prevent harvesters and seeders from working in the wrong season (FP: Medium)
 
-**Seb:** When you try to harvest during rain, a message appears that you cannot do it. I see a simple implementation similar to that. Detect what the player is doing and then prevent the action. A more complicated solution: allow the player to do it, and make crops fail. This will be heavily dependent on how we implement the crop cycle / growth length, so should be parked for now. 
+https://github.com/theSeb1979/FS17_seasons/issues/10
 
 ## Weather (FP: Low / Medium)
 
