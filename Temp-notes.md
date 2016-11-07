@@ -1,0 +1,3 @@
+1. Add help text when player is on foot (I think only having the help text when player is on foot will be best)
+2. Add implementation for the mod to show up only when the appropriate key is pressed. I am thinking K, since I can't think of anything else that uses it, unless you have some other good ideas
+3. Add an overlay and actually display the forecast itself. Ideally I am thinking, Days of week, with icon for conditions, low temp, high temp for each day
