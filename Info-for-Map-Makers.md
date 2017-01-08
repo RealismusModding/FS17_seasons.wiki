@@ -18,7 +18,6 @@ You can add frozen lakes by using the FrozenLake object. There are a couple of s
 - If you want vehicles to be able to ride on top of it, give it a collision plane, .
   - As of now, there is no traction adjustments when riding on ice
   - Be sure that this works, and vehicles don't glitch into some unbounded map area
-  - 
 - Make it a FrozenLake object. Now, it will only be visible when Seasons tells it to
 - Give it a nice frozen-lake texture.
 - Test it
