@@ -11,3 +11,24 @@ If you would like to add your own animals and growth data for your map, then you
 ### Texture Replacements
 
 ### Snow Mask
+
+### Adding frozen lakes and waters
+You can add frozen lakes by using the FrozenLake object. There are a couple of steps to make this work:
+- Make a new shape that covers your lake / rivers / waters. Place it a tad higher than your actual water. NOTE: this includes the GE waterPlane (defined by setting the water height of the map).
+- If you want vehicles to be able to ride on top of it, give it a collision plane, .
+  - As of now, there is no traction adjustments when riding on ice
+  - Be sure that this works, and vehicles don't glitch into some unbounded map area
+  - 
+- Make it a FrozenLake object. Now, it will only be visible when Seasons tells it to
+- Give it a nice frozen-lake texture.
+- Test it
+
+Note: giving it transparency might look odd because there is still water below it.
+Note: If you want snow to fall on top of the ice (adding traction adjustments), make sure your snow mask does not cover the waters.
+Note: If you want vehicles to be able to pick it up, also make sure there is no tipCol on the lakes. WARNING: We advice against this, as having no tipCol in waters makes the game possibly very messy.
+
+Our advised setup if you want drivable lakes: a collision plane, snow mask removed but tipCol masked, so that vehicles can drive on it but cant remove it by hand.
+If you don't want drivable lakes, only add the object, no collision and don't let snow fall on it.
+
+### Adding season-based objects
+It is possible to add objects that are only visible in one or more seasons, by using the SeasonAdmirer object.
