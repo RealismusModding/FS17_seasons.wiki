@@ -1,5 +1,6 @@
 Welcome to the FS17_seasons wiki!
 
+[Frequently Asked Questions](https://github.com/RealismusModding/FS17_seasons/wiki/Frequently-Asked-Questions)
 
 [Info for Map Makers](https://github.com/RealismusModding/FS17_seasons/wiki/Info-for-Map-Makers)
 
