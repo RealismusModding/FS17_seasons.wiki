@@ -46,5 +46,7 @@ A: Seb: WIP, to be answered soon.
 A: Season length can be set to 3, 6, 9 or 12 days. So, if season length is set to 3 days, that means early season will be day 1, mid will be day 2 and late will 3. 
 
 Season length 6 days - early: [days 1-2] mid: [days 3-4] late: [days 5-6]
+
 Season length 9 days - early: [days 1-3] mid: [days 4-6] late: [days 7-9]
+
 Season length 12 days - early: [days 1-4] mid: [days 5-8] late: [days 9-12]
