@@ -15,7 +15,7 @@ If the soil is frozen (soil temperature below 0℃) you will not be able to do a
 ## Q: Why is the costs for hired helpers varying?
 Hired workers now have work hours between 6 am and 6 pm Monday to Friday. The wages has been reduced compared to the original game. Overtime will be charged outside regular working hours as 150% of the regular wage.
 
-## Q: I pay mcuh less for machinery upkeep now. Why is that?
+## Q: I pay much less for machinery upkeep now. Why is that?
 The machinery upkeep system has been changed and is now based on real data for the operating costs of agricultural machinery. By using this mod you will pay a low daily interest and tax as basis for the machinery upkeep. In addition you will be required to do maintenance twice a year or every 30 engine hours for any motorised machinery to avoid an increase in machinery upkeep. 
 
 ## Q: It says that I need to maintain my vehicle. How do I do that? 
