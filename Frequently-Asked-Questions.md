@@ -21,7 +21,7 @@ The machinery upkeep system has been changed and is now based on real data for t
 ## Q: It says that I need to maintain my vehicle. How do I do that? 
 The maintenance can either be done at the dealer or at the placeable workshop. It is more costly to conduct maintenance at the dealer than at your own workshop. It is more costly to maintain machinery that has been used much or that is older. But unused machinery has a low maintenance cost. In case maintenance is overdue, both upkeep and the maintenance cost will be higher. The longer you wait the more costly it will be. 
 
-## Q: My tractor has broken down. What can I do to prevent that from happening?
+## Q: Why does my tractor break down?
 Motorised machinery with overdue maintenance might break down. The longer you wait the higher the chance is that you will experience breakdowns. To avoid breakdowns you should do maintenance in due time. There is no need to manually maintain equipment that is not motorised (i.e. not with specialization <motorized>) as this is done automatically. 
 
 ## Q: I see the sell price of the machinery is different than it used to be. How is the sell price determined?
