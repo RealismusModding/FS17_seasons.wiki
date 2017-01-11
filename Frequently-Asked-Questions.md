@@ -1,5 +1,5 @@
 ## Q: My seeds keep disappearing?!
-A: You are seeding in the wrong season. You can look in the Seasons menu when you can seed each product (WIP not implemented yet). Like in real life, if the soil becomes too cold, crops will not grow. This means winter crops needs to be planted before the temperature drops too much in autumn. You will also have to wait in spring until the soil is warm enough for seeds to germinate in the soil. The temperature limit for sowing is set to 5℃.
+A: You are seeding in the wrong season. You can look in the Seasons menu when you can plant each crop (WIP not implemented yet). Like in real life, if the soil becomes too cold, crops will not grow. This means winter crops needs to be planted before the temperature drops too much in autumn. You will also have to wait in spring until the soil is warm enough for seeds to germinate in the soil. The temperature limit for sowing is set to 5℃.
 
 ## Q: Which seeds can be planted in the autumn?
 A: Currently wheat, barley and canola
