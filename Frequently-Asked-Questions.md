@@ -27,6 +27,6 @@ A: Motorised machinery with overdue maintenance might break down. The longer you
 ## Q: I see the sell price of the machinery is different than it used to be. How is the sell price determined?
 A: The sell price of the machinery is revised in the mod and based on actual data for depreciation of value of agricultural machinery. The model has been benchmarked towards advertised machinery. Note that machinery requiring maintenance will have lower sell value. Operating hours are now more important for the sell price than the age of the machinery. 
 
-## Q: Why do you now support adding the Seasons mod to an existing savegame?
-A:
+## Q: Why do you not support adding the Seasons mod to an existing savegame?
+A: Because it is impossible for us to test that this will work properly. We are not responsible for any puppies, kittens, or save games that may be hurt by this mod. 
 
