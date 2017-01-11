@@ -37,7 +37,7 @@ A: The sell price of the machinery is revised in the mod and based on actual dat
 A: Because it is impossible for us to test that this will work properly. We are not responsible for any puppies, kittens, or save games that may be hurt by this mod. 
 
 ## Q: How does the growth work?
-A: There are 12 growth periods during a year. A year is made up of 4 seasons. Therefore each season has 3 growth periods. We do not consider these as months. Instead, we think of them as early, mid and late periods of a season. So, spring would be broken up into early spring, mid spring and late spring. Most crops can be planted in spring and they will grow. Crops planted in the summer will not grow and will die. No growth happens during winter. 
+A: There are 12 growth periods during a year. A year is made up of 4 seasons. Therefore each season has 3 growth periods. We do not consider these as months. Instead, we think of them as early, mid and late periods of a season. So, spring would be broken up into early spring, mid spring and late spring. Most crops can be planted in spring and they will grow. Crops planted in the summer will not grow and will die, except for grass, poplar and oilseed radish. These can be planted any time except for when the soil is frozen. No growth happens during winter. Any crops left that should have been harvested in summer or autumn will wither and die at the beginning of winter.  
 
 ## Q: What are the growth patterns for all crops? If I plant crop x in season y when will it be ready to harvest?
 A: Seb: WIP, to be answered soon.
