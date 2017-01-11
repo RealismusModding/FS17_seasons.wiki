@@ -36,7 +36,15 @@ A: The sell price of the machinery is revised in the mod and based on actual dat
 ## Q: Why do you not support adding the Seasons mod to an existing savegame?
 A: Because it is impossible for us to test that this will work properly. We are not responsible for any puppies, kittens, or save games that may be hurt by this mod. 
 
+## Q: How does the growth work?
+A: There are 12 growth periods during a year. A year is made up of 4 seasons. Therefore each season has 3 growth periods. We do not consider these as months. Instead, we think of them as early, mid and late periods of a season. So, spring would be broken up into early spring, mid spring and late spring. Most crops can be planted in spring and they will grow. Crops planted in the summer will not grow and will die. No growth happens during winter. 
+
 ## Q: What are the growth patterns for all crops? If I plant crop x in season y when will it be ready to harvest?
 A: Seb: WIP, to be answered soon.
 
+## Q: How does season length work with the growth periods
+A: Season length can be set to 3, 6, 9 or 12 days. So, if season length is set to 3 days, that means early season will be day 1, mid will be day 2 and late will 3. 
 
+Season length 6 days - early: [days 1-2] mid: [days 3-4] late: [days 5-6]
+Season length 9 days - early: [days 1-3] mid: [days 4-6] late: [days 7-9]
+Season length 12 days - early: [days 1-4] mid: [days 5-8] late: [days 9-12]
