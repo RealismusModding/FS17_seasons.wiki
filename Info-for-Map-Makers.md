@@ -15,11 +15,19 @@ The snow mask will keep snow from falling inside sheds, houses, rivers and on mo
 The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, snow will not fall.
 
 - Copy the three texture files invisible_mask_diffuse, invisible_mask_diffuse0, and SeasonsSnowMask_density into your map01 folder.
-- Insert the following two lines under <Files> and insert the f
+- Insert the following two lines under <Files> and insert the following two lines:
+
 `<File fileId="100050" filename="map01/invisible_mask_diffuse.png" relativePath="true"/>`
 `<File fileId="100041" filename="map01/SeasonsSnowMask_density.png" relativePath="true"/>`
-- Search for windrowFoliageShader.xml and copy the fileID
 
+- Search for windrowFoliageShader.xml and copy the fileId
+- Insert the following at the end of <Materials> and replace ???? with the fileId of the windrowFoliageShader:
+
+'<Material name="SeasonsSnowMask" materialId="10008" ambientColor="1 1 1" customShaderId="?????????"> -- you must substitute your number (same as above).
+      <Texture fileId="100050"/>
+      <CustomParameter name="alphaBlendStartEnd" value="70 75 0 0"/>
+      <CustomParameter name="cellSizeTerrainSizeScaleXZScaleY" value="16 1024 2 255"/>
+    </Material>'
 
 ### Adding frozen lakes and waters
 You can add frozen lakes by using the FrozenLake object. There are a couple of steps to make this work:
