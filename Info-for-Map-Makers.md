@@ -14,6 +14,13 @@ If you would like to add your own animals and growth data for your map, then you
 The snow mask will keep snow from falling inside sheds, houses, rivers and on model roads. It is important that you supply a snow mask so that Seasons can use snow up to 0.5 meter. (It will otherwise default to 0.06m. See the FAQ)
 The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, snow will not fall.
 
+- Copy the three texture files invisible_mask_diffuse, invisible_mask_diffuse0, and SeasonsSnowMask_density into your map01 folder.
+- Insert the following two lines under <Files> and insert the f
+`<File fileId="100050" filename="map01/invisible_mask_diffuse.png" relativePath="true"/>`
+`<File fileId="100041" filename="map01/SeasonsSnowMask_density.png" relativePath="true"/>`
+- Search for windrowFoliageShader.xml and copy the fileID
+
+
 ### Adding frozen lakes and waters
 You can add frozen lakes by using the FrozenLake object. There are a couple of steps to make this work:
 - Make a new shape that covers your lake / rivers / waters. Place it a tad higher than your actual water. NOTE: this includes the GE waterPlane (defined by setting the water height of the map).
