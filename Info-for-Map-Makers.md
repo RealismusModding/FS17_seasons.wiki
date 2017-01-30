@@ -15,6 +15,7 @@ The snow mask will keep snow from falling inside sheds, houses, rivers and on mo
 The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, snow will not fall.
 
 - Copy the three texture files invisible_mask_diffuse, invisible_mask_diffuse0, and SeasonsSnowMask_density into your map01 folder.
+- The code to use is also supplied in the map01.i3d file.
 - Insert the following two lines under <Files> and insert the following two lines:
 
 `<File fileId="100050" filename="map01/invisible_mask_diffuse.png" relativePath="true"/>`
@@ -34,6 +35,13 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
     `<FoliageMultiLayer densityMapId="100041" numChannels="5" numTypeIndexChannels="0">`
     `     <FoliageSubLayer name="SeasonsSnowMask" numDensityMapChannels="1" materialId="10008" cellSize="8" viewDistance="80" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>`
 `</FoliageMultiLayer>`
+
+- Now, in Giants Editor, use terrain foliage paint mode to paint windrowfoliage wherever snow must NOT appear (roads, inside buildings) (it appears in list as SeasonsSnowMask).
+- Save in Giants Editor before launching the game
+- Rename invisible_mask_diffuse to invisible_mask_diffuse1 (to switch off the 'windrow paint')
+- Rename invisible_mask_diffuse0 to invisibe_mask_diffuse (to switch on 'invisible texture' )
+
+- Snow should now appear correctly and not where the windrow was painted.
 
 ### Adding frozen lakes and waters
 You can add frozen lakes by using the FrozenLake object. There are a couple of steps to make this work:
