@@ -29,6 +29,12 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
     `     <CustomParameter name="cellSizeTerrainSizeScaleXZScaleY" value="16 1024 2 255"/>`
     `</Material>`
 
+- Insert the following at the end of <Layers>:
+
+    `<FoliageMultiLayer densityMapId="100041" numChannels="5" numTypeIndexChannels="0">`
+    `     <FoliageSubLayer name="SeasonsSnowMask" numDensityMapChannels="1" materialId="10008" cellSize="8" viewDistance="80" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>`
+`</FoliageMultiLayer>`
+
 ### Adding frozen lakes and waters
 You can add frozen lakes by using the FrozenLake object. There are a couple of steps to make this work:
 - Make a new shape that covers your lake / rivers / waters. Place it a tad higher than your actual water. NOTE: this includes the GE waterPlane (defined by setting the water height of the map).
