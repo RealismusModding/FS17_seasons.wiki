@@ -18,13 +18,13 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
 
 - Copy the three texture files invisible_mask_diffuse, invisible_mask_diffuse0, and SeasonsSnowMask_density into your map01 folder.
 - The code to use is also supplied in the map01.i3d file.
-- Insert the following two lines under <Files> and insert the following two lines:
+- Insert the following two lines under `<Files>`:
 
 `<File fileId="100050" filename="map01/invisible_mask_diffuse.png" relativePath="true"/>`
 `<File fileId="100041" filename="map01/SeasonsSnowMask_density.png" relativePath="true"/>`
 
 - Search for windrowFoliageShader.xml and copy the fileId
-- Insert the following at the end of <Materials> and replace ???? with the fileId of the windrowFoliageShader:
+- Insert the following at the end of `<Materials>` and replace ???? with the fileId of the windrowFoliageShader:
 
     `<Material name="SeasonsSnowMask" materialId="10008" ambientColor="1 1 1" customShaderId="">`
     `     <Texture fileId="100050"/>`
@@ -32,7 +32,7 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
     `     <CustomParameter name="cellSizeTerrainSizeScaleXZScaleY" value="16 1024 2 255"/>`
     `</Material>`
 
-- Insert the following at the end of <Layers>:
+- Insert the following at the end of `<Layers>`:
 
     `<FoliageMultiLayer densityMapId="100041" numChannels="5" numTypeIndexChannels="0">`
     `     <FoliageSubLayer name="SeasonsSnowMask" numDensityMapChannels="1" materialId="10008" cellSize="8" viewDistance="80" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>`
