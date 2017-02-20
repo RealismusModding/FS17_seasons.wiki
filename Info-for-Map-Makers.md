@@ -25,18 +25,19 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
 
 - Search for windrowFoliageShader.xml and copy the fileId
 - Insert the following at the end of `<Materials>` and replace ???? with the fileId of the windrowFoliageShader:
-
-    `<Material name="SeasonsSnowMask" materialId="10008" ambientColor="1 1 1" customShaderId="">`
-    `     <Texture fileId="100050"/>`
-    `     <CustomParameter name="alphaBlendStartEnd" value="70 75 0 0"/>`
-    `     <CustomParameter name="cellSizeTerrainSizeScaleXZScaleY" value="16 1024 2 255"/>`
-    `</Material>`
-
+```
+<Material name="SeasonsSnowMask" materialId="10008" ambientColor="1 1 1" customShaderId="">
+     <Texture fileId="100050"/>
+     <CustomParameter name="alphaBlendStartEnd" value="70 75 0 0"/>
+     <CustomParameter name="cellSizeTerrainSizeScaleXZScaleY" value="16 1024 2 255"/>
+</Material>
+```
 - Insert the following at the end of `<Layers>`:
-
-    `<FoliageMultiLayer densityMapId="100041" numChannels="5" numTypeIndexChannels="0">`
-    `     <FoliageSubLayer name="SeasonsSnowMask" numDensityMapChannels="1" materialId="10008" cellSize="8" viewDistance="80" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>`
-`</FoliageMultiLayer>`
+```
+<FoliageMultiLayer densityMapId="100041" numChannels="5" numTypeIndexChannels="0">`
+     <FoliageSubLayer name="SeasonsSnowMask" numDensityMapChannels="1" materialId="10008" cellSize="8" viewDistance="0" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>
+</FoliageMultiLayer>
+```
 
 - Now, in Giants Editor, use terrain foliage paint mode to paint windrowfoliage wherever snow must NOT appear (roads, inside buildings) (it appears in list as SeasonsSnowMask).
 - Save in Giants Editor before launching the game
