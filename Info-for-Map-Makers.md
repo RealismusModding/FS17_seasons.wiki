@@ -35,7 +35,7 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
 - Insert the following at the end of `<Layers>`:
 ```
 <FoliageMultiLayer densityMapId="100041" numChannels="5" numTypeIndexChannels="0">`
-     <FoliageSubLayer name="SeasonsSnowMask" numDensityMapChannels="1" materialId="10008" cellSize="8" viewDistance="0" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>
+     <FoliageSubLayer name="SeasonsSnowMask" numDensityMapChannels="1" materialId="10008" cellSize="8" viewDistance="80" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>
 </FoliageMultiLayer>
 ```
 
@@ -43,6 +43,7 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
 - Save in Giants Editor before launching the game
 - Rename invisible_mask_diffuse to invisible_mask_diffuse1 (to switch off the 'windrow paint')
 - Rename invisible_mask_diffuse0 to invisibe_mask_diffuse (to switch on 'invisible texture' )
+- After you finished editing in GE, change the viewDistance from 80 to 0 to hide it correctly. When you want to do changes again, set it back to 80.
 
 - Snow should now appear correctly and not where the windrow was painted.
 
