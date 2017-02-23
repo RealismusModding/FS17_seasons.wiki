@@ -67,7 +67,7 @@ It is possible to add objects that are only visible in one or more seasons, by u
 
 ### Console commands
 There are 4 console commands for testing your map:
-- ssResetGrowth resets all growth
-- ssAddSnow adds a layer of snow
-- ssRemoveSnow removes a layer of snow
-- ssResetSnow removes all snow on the map
+- `ssResetGrowth` resets all growth
+- `ssAddSnow` adds a layer of snow
+- `ssRemoveSnow` removes a layer of snow
+- `ssResetSnow` removes all snow on the map
