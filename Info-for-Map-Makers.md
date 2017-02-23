@@ -26,7 +26,7 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
 - Search for windrowFoliageShader.xml and copy the fileId
 - Insert the following at the end of `<Materials>` and replace ???? with the fileId of the windrowFoliageShader:
 ```
-<Material name="SeasonsSnowMask" materialId="10008" ambientColor="1 1 1" customShaderId="">
+<Material name="SeasonsSnowMask" materialId="10008" ambientColor="1 1 1" customShaderId="????">
      <Texture fileId="100050"/>
      <CustomParameter name="alphaBlendStartEnd" value="70 75 0 0"/>
      <CustomParameter name="cellSizeTerrainSizeScaleXZScaleY" value="16 1024 2 255"/>
