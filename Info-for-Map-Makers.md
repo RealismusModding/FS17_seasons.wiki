@@ -47,6 +47,8 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
 
 - Snow should now appear correctly and not where the windrow was painted.
 
+- In case you have downloading the .gdm file for a map, it should be placed in the map01 folder together with the other .gdm files. 
+
 ### Adding frozen lakes and waters
 You can add frozen lakes by using the FrozenLake object. There are a couple of steps to make this work:
 - Make a new shape that covers your lake / rivers / waters. Place it a tad higher than your actual water. NOTE: this includes the GE waterPlane (defined by setting the water height of the map).
