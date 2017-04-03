@@ -9,6 +9,13 @@ If you would like to add your own animals and growth data for your map, then you
 2. Rename the files to seasons_animals.xml and seasons_growth.xml
 
 ### Texture Replacements
+TODO
+
+There is a console command to quickly switch the textures to another season:
+```
+ssSetVisuals <season>
+```
+where <season> is autumn, summer, winter, spring.
 
 ### Snow Mask
 The snow mask will keep snow from falling inside sheds, houses, rivers and on model roads. It is important that you supply a snow mask so that Seasons can use snow up to 0.5 meter. (It will otherwise default to 0.06m. See the FAQ)
