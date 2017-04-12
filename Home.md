@@ -1,6 +1,6 @@
 Welcome to the FS17_seasons wiki
 
-[Help](https://github.com/RealismusModding/FS17_seasons/wiki/Help)
+[Help](Help-Home)
 
 [Frequently Asked Questions](https://github.com/RealismusModding/FS17_seasons/wiki/Frequently-Asked-Questions)
 
