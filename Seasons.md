@@ -29,7 +29,7 @@ After changing the seasons length, it is recommended that you save the game and 
 
 Otherwise the the game will get out of sync with the extra load of Seasons
 
-## Mod conflicts
+### Mod conflicts
 Do not load multiple map mods. Only load the map you are using!
 
 - Any mod that manipulates the weather, e.g. Multi overlay hud
