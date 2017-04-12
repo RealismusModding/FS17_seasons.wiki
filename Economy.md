@@ -1,6 +1,6 @@
 ### Loans
 
-The arbitrary loan cap in the vanilla game has now been scrapped and replaced with a loan cap based on your equity. We set the loan cap to be 30% of the value of land that you own with a minimum of 300,000. In addition, the interest payable on the loan has been adjusted to the year length. 
+The arbitrary loan cap in the vanilla game has been removed and replaced with a loan cap based on your equity. We set the loan cap to be 30% of the value of land that you own with a minimum of 300,000. In addition, the interest payable on the loan has been adjusted to the year length. 
 
 ### Prices
 
