@@ -1,13 +1,14 @@
-A new game starts on the first day of spring with all fields reset to the harvested stage, thus simulating a  farm that you have bought that hasn't been looked after for some time. 
+A new game starts on the first day of spring with all fields reset to being harvested, thus simulating a  farm that you have bought that hasn't been looked after for some time. You will have to start your game by ploughing, cultivating and seeding your fields before the plant season is over.
 
 Nearly all aspects of the game have been changed to suit the season.
 
-General activities for each season
+General activities for each season:
 * Spring - ploughing, cultivating, fertilising, sowing, spraying
-* Summer - spraying, harvesting
+* Summer - spraying, harvesting, mowing grass and baling hay
 * Autumn - harvesting, ploughing, cultivating, fertilising, sowing, spraying
 * Winter - animal husbandry, vehicle and equipment maintenance, forestry
 
+Winters are especially hard because you will not be able to mow any grass for your animals. All their food must come from hay bales you already made.
 
 wip - Winters have longer nights than summers. In the winter it might be light only 8 hours while in summer it is near 17 hours.
 
