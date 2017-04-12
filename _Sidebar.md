@@ -1,11 +1,11 @@
 * [Wiki Home](wiki)
-* * * [Manual](Manual)
+* [Manual](Manual)
 
-* [Seasons](Seasons)
+* * [Seasons](Seasons)
 
-* [Hud Overview](Hud-Overview)
+* * [Hud Overview](Hud-Overview)
 
-* [Weather](Weather)
+* * [Weather](Weather)
 
 * [Crops](Crops)
 
