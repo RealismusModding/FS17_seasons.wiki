@@ -9,6 +9,5 @@
     * [Vehicles](Vehicles)
     * [Economy](Economy)
     * [Miscellaneous](Miscellaneous)
-    * [Advanced](Advanced)
 * [Found a bug?](Bugs)
 * [Info for Map Makers](Info-for-Map-Makers)
