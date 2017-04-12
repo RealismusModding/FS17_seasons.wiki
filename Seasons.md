@@ -21,6 +21,22 @@ Because each season consists of 3 growth transitions, the season length can only
 To change the season length, open the Seasons menu (Alt + S) and navigate to ...
 After changing the seasons length, it is recommended that you save the game and then restart, by quitting and reloading the game. 
 
+
+### Warnings for gameplay
+
+- Do not fast forward faster than 6000x on singleplayer (preferable even slower)
+- Do not fast forward faster than 1200x on multiplayer (120x is even better)
+
+Otherwise the the game will get out of sync with the extra load of Seasons
+
+## Mod conflicts
+Do not load multiple map mods. Only load the map you are using!
+
+- Any mod that manipulates the weather, e.g. Multi overlay hud
+- Any mod that manipulates growth
+- Any mod that changes animals
+- Any 'season manager' type mods
+
 [Next](Hud-Overview)
 
 
