@@ -1,5 +1,3 @@
-The Seasons mod adjusts nearly all aspects of the game. 
-
 [Seasons](Seasons)
 
 [Hud Overview](Hud-Overview)
