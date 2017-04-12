@@ -2,14 +2,16 @@
 
 [Seasons](Help_Seasons)
 
-[Weather](help-weather)
+[Hud Overview](Hud-Overview)
 
-[Crops](help-crops)
+[Weather](Weather)
 
-[Animals](help-animals)
+[Crops](Crops)
 
-[Vehicles](help-vehicles)
+[Animals](Animals)
 
-[Economy](help-economy)
+[Vehicles](Vehicles)
 
-[Miscellaneous](help-misc)
+[Economy](Economy)
+
+[Miscellaneous](Miscellaneous)
