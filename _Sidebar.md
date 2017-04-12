@@ -1,21 +1,21 @@
-[Help Home](Help-Home)
+* [Manual Home](Manual)
 
-[Seasons](Seasons)
+* [Seasons](Seasons)
 
-[Hud Overview](Hud-Overview)
+* [Hud Overview](Hud-Overview)
 
-[Weather](Weather)
+* [Weather](Weather)
 
-[Crops](Crops)
+* [Crops](Crops)
 
-[Animals](Animals)
+* [Animals](Animals)
 
-[Vehicles](Vehicles)
+* [Vehicles](Vehicles)
 
-[Economy](Economy)
+* [Economy](Economy)
 
-[Miscellaneous](Miscellaneous)
+* [Miscellaneous](Miscellaneous)
 
-[Frequently Asked Questions](Frequently-Asked-Questions)
+* [Frequently Asked Questions](Frequently-Asked-Questions)
 
-[Advanced](Advanced)
+* [Advanced](Advanced)
