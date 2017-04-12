@@ -1,4 +1,5 @@
-* [Manual Home](Manual)
+* [Wiki Home] (wiki)
+* * * [Manual](Manual)
 
 * [Seasons](Seasons)
 
