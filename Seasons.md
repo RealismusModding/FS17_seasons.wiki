@@ -1,6 +1,6 @@
 A new game starts on the first day of spring. Each season consists of 3 periods, referred to as early, mid and late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as growth transitions. 
 
-Nearly all aspects of the game have been changed to suit the Season.
+Nearly all aspects of the game have been changed to suit the season.
 
 General activities for each season
 * Spring - ploughing, cultivating, fertilising, sowing, spraying
