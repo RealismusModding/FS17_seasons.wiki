@@ -4,7 +4,7 @@ The arbitrary loan cap in the vanilla game has been removed and replaced with a 
 
 ### Prices
 
-The prices of products change realistically during the year based on supply/demand dynamics that occur in the real world. When something is in high supply, the prices will be lower. When something is in high demand, the prices will be higher. For example, the prices of firewood will increase in the winter due to higher demand. 
+The prices of products change realistically during the year, based on supply/demand dynamics that occur in the real world. When something is in high supply, the prices will be lower. When something is in high demand, the prices will be higher. For example, the prices of firewood will increase in the winter due to higher demand. 
 
 The prices of some produce, which normally would not be sold by a farm, have been reduced to 0. This currently includes grass, hay and straw that hasn't been baled and also grass bales. Hay, silage and straw bales can be sold as usual. 
 
