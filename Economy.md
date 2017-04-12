@@ -1,6 +1,9 @@
+Seasons has a new rebalanced economy that feels more realistic and has a better connection with what is currently happening in your game.
+
 ### Loans
 
-The arbitrary loan cap in the vanilla game has been removed and replaced with a loan cap based on your equity. We set the loan cap to be 30% of the value of land and placeable buildings that you own with a minimum of 300,000. In addition, the interest payable on the loan has been adjusted to the year length. 
+The arbitrary loan cap in the vanilla game has been removed and replaced with a loan cap based on your equity, which is the combined value of your land and placeable buildings. The new loan cap is 30% of that equity with a minimum of 300,000 and a maximum of 1,000,000. In addition, the interest payable on the loan has been increased and is adjusted to the year length.
+Be sure to pay off your loans as the interest rates are higher now.
 
 ### Prices
 
