@@ -14,7 +14,7 @@ wip - Winters have longer nights than summers. In the winter it might be light o
 
 ### Season Length
 
-Each season consists of 3 periods, referred to as early, mid or late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as transitions. Because each season consists of 3 transitions, the season length can only be set to a multiple of 3 days, with 3 as a minimum, which would mean a transition lasting one day and  full year being 12 days. For gameplay purposes we have chosen 12 days as the maximum. A 12 day season length will result in each transition lasting 4 days and a full year lasting 48 days. 
+Each season consists of 3 periods, referred to as early, mid or late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as transitions. Because each season consists of 3 transitions, the season length can only be set to a multiple of 3 days. 3 days is the minimum season length, which would mean a transition lasting one day and a full year lasting 12 days. For gameplay purposes we have chosen 12 days as the maximum. A 12 day season length will result in each transition lasting 4 days and a full year lasting 48 days. 
 
 To change the season length, open the Seasons menu (Alt + S) and navigate to ...
 After changing the seasons length, it is recommended that you save the game and then restart, by quitting and reloading the game. 
