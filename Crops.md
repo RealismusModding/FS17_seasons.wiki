@@ -19,3 +19,28 @@ WIP
 - Using a tedder when crops are wet or when it is raining, leaves wet grass, not dry grass.
 
 - Bunker Silo contents now take one third of a season to ferment.
+
+
+## Q: My crops keep disappearing?!
+A: You are seeding in the wrong season. You can look in the Seasons menu to find out when you can plant each crop. Like in real life, if the soil becomes too cold, crops will not grow. This means winter crops needs to be planted before the temperature drops too much in autumn. You will also have to wait in spring until the soil is warm enough for seeds to germinate in the soil. The temperature limit for sowing is set for each fruit in the growth.xml file. 
+
+## Q: Which crops can be planted in the autumn?
+A: Currently poplar, grass, oilseed radish, wheat, barley and canola. Anything else will die during the winter. 
+
+## Q: Does the mod support non-standard fruits?
+A: Yes, but in a very rudimentary manner at this point in time. Any non-default fruits will follow the same growth pattern as barley. 
+
+## Q: How does the growth work?
+A: There are 12 growth periods during a year. A year is made up of 4 seasons. Therefore each season has 3 growth periods. We do not consider these as months. Instead, we think of them as early, mid and late periods of a season. So, spring would be broken up into early spring, mid spring and late spring. Most crops can be planted in spring and they will grow. Crops planted in the summer will not grow and will die, except for grass, poplar and oilseed radish. These can be planted any time except for when the soil is frozen. No growth happens during winter. Any crops left that should have been harvested in summer or autumn will wither and die at the beginning of winter.  
+
+## Q: What are the growth patterns for all crops? If I plant crop x in season y when will it be ready to harvest?
+A: Seb: WIP, to be answered soon.
+
+## Q: How does season length work with the growth periods
+A: Season length can be set to 3, 6, 9 or 12 days. So, if season length is set to 3 days, that means early season will be day 1, mid will be day 2 and late will 3. 
+
+Season length 6 days - early: [days 1-2] mid: [days 3-4] late: [days 5-6]
+
+Season length 9 days - early: [days 1-3] mid: [days 4-6] late: [days 7-9]
+
+Season length 12 days - early: [days 1-4] mid: [days 5-8] late: [days 9-12]
