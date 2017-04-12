@@ -21,7 +21,7 @@ To change the season length, open the Seasons menu (`Alt + S` by default) and na
 
 ### Warnings for Gameplay
 
-We do not officially support activating the seasons mod on an existing save game. Instead, we recommend that you start a new game. However, using an existing save game is possible and probably will work. We just will not be able to help if things go wrong. Always make a back up of your save game before activating the seasons mod. We are not responsible for corrupt save games. 
+We do not officially support activating the seasons mod on an existing save game. Instead, we recommend that you start a new game. However, using an existing save game is possible and probably will work. We just will not be able to help if things go wrong. Always make a backup of your save game before activating the seasons mod. We are not responsible for corrupt save games. 
 
 If you are using a fast forward mod, keep within the below thresholds, otherwise the game will get out of sync with the extra load of seasons:
 - Do not fast forward faster than 6000x on singleplayer (preferable even slower)
@@ -29,11 +29,13 @@ If you are using a fast forward mod, keep within the below thresholds, otherwise
 
 ### Mod Conflicts
 
-Do not load multiple map mods. Only load the map you are using! In other words, make sure that you deselect all other maps in the mod selection screen. 
-
+The Seasons mod touches almost all parts of the game. It will therefore conflict with a lot of script mods. Here is a list of types of mods that will conflict if they have not been updated specifically for Seasons:
 - Any mod that manipulates the weather, e.g. Multi overlay hud
-- Any mod that manipulates growth
-- Any mod that changes animals
+- Any mod that manipulates growth, e.g. SoilMod
+- Any mod that changes animals, e.g. Livestock Manager
 - Any 'season manager' type mods
+- Any mod that changes prices
+
+There is an issue with the game when loading multiple map mods. Always only load the mod map you are going to play on and disable all maps in the mod selection screen.
 
 [Next](Hud-Overview)
