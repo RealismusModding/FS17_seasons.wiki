@@ -22,7 +22,7 @@ To change the season length, open the Seasons menu (Alt + S) and navigate to ...
 After changing the seasons length, it is recommended that you save the game and then restart, by quitting and reloading the game. 
 
 
-### Warnings for gameplay
+### Warnings for Gameplay
 
 We do not officially support activating the seasons mod on an existing save game. Instead, we recommend that you start a new game. However, using an existing save game is possible and probably will work. We just will not be able to help if things go wrong. Always make a back up of your save game before activating the seasons mod. We are not responsible for corrupt save games. 
 
@@ -30,7 +30,7 @@ If you are using a fast forward mod, keep within the below thresholds, otherwise
 - Do not fast forward faster than 6000x on singleplayer (preferable even slower)
 - Do not fast forward faster than 1200x on multiplayer (120x is even better)
 
-### Mod conflicts
+### Mod Conflicts
 
 Do not load multiple map mods. Only load the map you are using! In other words, make sure that you deselect all other maps in the mod selection screen. 
 
