@@ -7,16 +7,18 @@
 
     * [Weather](Weather)
 
-* [Crops](Crops)
+    * [Crops](Crops)
 
-* [Animals](Animals)
+    * [Animals](Animals)
 
-* [Vehicles](Vehicles)
+    * [Vehicles](Vehicles)
 
-* [Economy](Economy)
+    * [Economy](Economy)
 
-* [Miscellaneous](Miscellaneous)
+    * [Miscellaneous](Miscellaneous)
 
-* [Frequently Asked Questions](Frequently-Asked-Questions)
+    * [Frequently Asked Questions](Frequently-Asked-Questions)
 
-* [Advanced](Advanced)
+    * [Advanced](Advanced)
+* [Found a bug?](Bugs)
+* [Info for Map Makers](Info-for-Map-Makers)
