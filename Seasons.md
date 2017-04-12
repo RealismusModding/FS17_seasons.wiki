@@ -1,4 +1,4 @@
-A new game starts on the first day of spring with all fields reset to the harvested stage, thus simulating a  farm that you have bought that hasn't been looked after for some time. Each season consists of 3 periods, referred to as early, mid and late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as growth transitions. 
+A new game starts on the first day of spring with all fields reset to the harvested stage, thus simulating a  farm that you have bought that hasn't been looked after for some time. 
 
 Nearly all aspects of the game have been changed to suit the season.
 
@@ -16,7 +16,7 @@ wip - Winters have longer nights than summers. In the winter it might be light o
 - Bunker Silo contents now take one third of a season to ferment.
 ### Season Length
 
-Because each season consists of 3 growth transitions, the season length can only be set to a multiple of 3, with 3 as a minimum. For gameplay purposes we have chosen 12 days as the maximum. A 12 day season length will result in each growth transition lasting 4 days. 
+Each season consists of 3 periods, referred to as early, mid and late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as growth transitions. Because each season consists of 3 growth transitions, the season length can only be set to a multiple of 3, with 3 as a minimum. For gameplay purposes we have chosen 12 days as the maximum. A 12 day season length will result in each growth transition lasting 4 days. 
 
 To change the season length, open the Seasons menu (Alt + S) and navigate to ...
 After changing the seasons length, it is recommended that you save the game and then restart, by quitting and reloading the game. 
@@ -24,10 +24,11 @@ After changing the seasons length, it is recommended that you save the game and 
 
 ### Warnings for gameplay
 
+We do not officially support activating the seasons mod on an existing save game. Instead, we recommend that you start a new game. However, using an existing save game is possible and probably will work. We just will not be able to help if things go wrong. Always make a back up of your save game before activating the seasons mod. We are not responsible for corrupt save games. 
+
+If you are using a fast forward mod, keep within the below thresholds, otherwise the game will get out of sync with the extra load of seasons:
 - Do not fast forward faster than 6000x on singleplayer (preferable even slower)
 - Do not fast forward faster than 1200x on multiplayer (120x is even better)
-
-Otherwise the the game will get out of sync with the extra load of Seasons
 
 ### Mod conflicts
 Do not load multiple map mods. Only load the map you are using!
