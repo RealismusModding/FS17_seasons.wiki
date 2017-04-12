@@ -31,7 +31,8 @@ If you are using a fast forward mod, keep within the below thresholds, otherwise
 - Do not fast forward faster than 1200x on multiplayer (120x is even better)
 
 ### Mod conflicts
-Do not load multiple map mods. Only load the map you are using!
+
+Do not load multiple map mods. Only load the map you are using! In other words, make sure that you deselect all other maps in the mod selection screen. 
 
 - Any mod that manipulates the weather, e.g. Multi overlay hud
 - Any mod that manipulates growth
