@@ -8,6 +8,12 @@ General activities for each season
 * Autumn - harvesting, ploughing, cultivating, fertilising, sowing, spraying
 * Winter - animal husbandry, vehicle and equipment maintenance, forestry
 
+
+wip - Winters have longer nights than summers. In the winter it might be light only 8 hours while in summer it is near 17 hours.
+- Pedestrians do not spawn in the Winter.
+- When snow falls, tippers and shovels fill up. Put them in a shed (when the map has a snow mask) or activate the cover.
+- Snow will melt from tippers and shovels when it is not freezing outside.
+- Bunker Silo contents now take one third of a season to ferment.
 ### Season Length
 
 Because each season consists of 3 growth transitions, the season length can only be set to a multiple of 3, with 3 as a minimum. For gameplay purposes we have chosen 12 days as the maximum. A 12 day season length will result in each growth transition lasting 4 days. 
