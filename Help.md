@@ -1,7 +1,6 @@
 # Help
 
-[Seasons](Help_Seasons)
-
+[Seasons](Seasons)
 [Hud Overview](Hud-Overview)
 
 [Weather](Weather)
