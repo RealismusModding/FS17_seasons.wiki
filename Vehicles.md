@@ -22,3 +22,4 @@ A: The sell price of the machinery is revised in the mod and based on actual dat
 - If you don't maintain your vehicle, starting of the vehicle takes longer, and after a while it may not start at all
   - Currently there is no way to fix a completely broken vehicle: you can't drive it to a shop and resetting won't un-break it
 
+When snow falls, tippers and shovels fill up. Put them in a shed (when the map has a snow mask) or activate the cover.
