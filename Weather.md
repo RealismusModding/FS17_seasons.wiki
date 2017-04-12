@@ -10,6 +10,8 @@ WIP
 
 ### Snow
 
+- Pedestrians do not spawn in the Winter.
+
 - When snow falls, tippers and shovels fill up. Put them in a shed (when the map has a snow mask) or activate the cover.
 - Snow will melt from tippers and shovels when it is not freezing outside.
 
