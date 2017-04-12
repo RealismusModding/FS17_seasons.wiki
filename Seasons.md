@@ -1,4 +1,4 @@
-A new game starts on the first day of spring. Each season consists of 3 periods, referred to as early, mid and late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as growth transitions. 
+A new game starts on the first day of spring with all fields reset to the harvested stage, thus simulating a  farm that you have bought that hasn't been looked after for some time. Each season consists of 3 periods, referred to as early, mid and late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as growth transitions. 
 
 Nearly all aspects of the game have been changed to suit the season.
 
@@ -6,7 +6,7 @@ General activities for each season
 * Spring - ploughing, cultivating, fertilising, sowing, spraying
 * Summer - spraying, harvesting
 * Autumn - harvesting, ploughing, cultivating, fertilising, sowing, spraying
-* Winter - animal husbandry, forestry
+* Winter - animal husbandry, vehicle and equipment maintenance, forestry
 
 ### Season Length
 
