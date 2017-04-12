@@ -14,4 +14,4 @@
 
 [Miscellaneous](Miscellaneous)
 
-[Frequently Asked Questions)(Frequently-Asked-Questions)
+[Frequently Asked Questions](Frequently-Asked-Questions)
