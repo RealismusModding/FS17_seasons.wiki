@@ -4,7 +4,7 @@ The extra weather effects, such as snow, will work on any map, but for the full 
 
 The 7 day weather forecast is shown in the top left corner, just below the in-game hud, and by can be toggled by pressing left alt + f. A good farmer will use this forecast to plan their activities. 
 
-The weather can also be customised by map makers, or other mods. For further info, <insert link here>
+The weather can also be customised by map makers, or other mods. For further info, check out [further info for map makers](Info-for-Map-Makers)
 
 WIP
 
