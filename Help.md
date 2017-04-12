@@ -1,6 +1,6 @@
 # Help
 
-[Seasons](help-seasons)
+[Seasons](Help_Seasons)
 
 [Weather](help-weather)
 
