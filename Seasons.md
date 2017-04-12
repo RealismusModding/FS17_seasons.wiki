@@ -13,7 +13,7 @@ wip - Winters have longer nights than summers. In the winter it might be light o
 - Pedestrians do not spawn in the Winter.
 - When snow falls, tippers and shovels fill up. Put them in a shed (when the map has a snow mask) or activate the cover.
 - Snow will melt from tippers and shovels when it is not freezing outside.
-- Bunker Silo contents now take one third of a season to ferment.
+
 ### Season Length
 
 Each season consists of 3 periods, referred to as early, mid and late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as growth transitions. Because each season consists of 3 growth transitions, the season length can only be set to a multiple of 3, with 3 as a minimum. For gameplay purposes we have chosen 12 days as the maximum. A 12 day season length will result in each growth transition lasting 4 days. 
