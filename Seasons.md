@@ -1,7 +1,12 @@
+A new game starts on the first day of spring. Each season consists of 3 periods, referred to as early, mid and late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as growth transitions. 
 
-### Seasons
+Nearly all aspects of the game have been changed to suit the "Seasons theme". 
 
-Each season consists of 3 periods, referred to as early, mid and late in the game. Therefore, since there are 4 seasons, there are 12 of these periods, which we refer to as growth transitions. 
+General activities for each season
+* Spring - 
+* Summer - 
+* Autumn - 
+* Winter - 
 
 ### Season Length
 
