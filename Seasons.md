@@ -15,7 +15,6 @@ Because each season consists of 3 growth transitions, the season length can only
 To change the season length, open the Seasons menu (Alt + S) and navigate to ...
 After changing the seasons length, it is recommended that you save the game and then restart, by quitting and reloading the game. 
 
-
-
+[Next](Hud-Overview)
 
 
