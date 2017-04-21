@@ -11,38 +11,40 @@ If you would like to add your own animals and growth data for your map, then you
 ### Texture Replacements
 TODO
 
-There is a console command to quickly switch the textures to another season:
-```
-ssSetVisuals <season>
-```
-where <season> is autumn, summer, winter, spring.
-
 ### Snow Mask
-The snow mask will keep snow from falling inside sheds, houses, rivers and on model roads. It is important that you supply a snow mask so that Seasons can use snow up to 0.5 meter. (It will otherwise default to 0.06m. See the FAQ)
+*Note:* This section has been updated with a new snow system. If you convert from the old, remove all old xml from your map and start anew. You can rename your existing snowmask file (gdm) to `seasons_density.gdm` (or grle) and it should keep working.
 
-Credits to vasylko for supplying the files and to masseyharris for writing this procedure:
+The snow mask will keep snow from falling inside sheds, houses, rivers and on model roads. It is important that you supply a snow mask so that Seasons can use snow up to 0.5 meter. (It will otherwise default to 0.06m. See the FAQ)
 The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, snow will not fall.
 
 - Copy the three texture files invisible_mask_diffuse, invisible_mask_diffuse0, and SeasonsSnowMask_density into your map01 folder.
 - The code to use is also supplied in the map01.i3d file.
 - Insert the following two lines under `<Files>`:
 
-`<File fileId="100050" filename="map01/invisible_mask_diffuse.png" relativePath="true"/>`
-`<File fileId="100041" filename="map01/SeasonsSnowMask_density.png" relativePath="true"/>`
+```xml
+<File fileId="100050" filename="map01/invisible_mask_diffuse.png" relativePath="true"/>
+<File fileId="100051" filename="map01/seasons_density.png" relativePath="true"/>
+```
 
 - Search for windrowFoliageShader.xml and copy the fileId
 - Insert the following at the end of `<Materials>` and replace ???? with the fileId of the windrowFoliageShader:
-```
-<Material name="SeasonsSnowMask" materialId="10008" ambientColor="1 1 1" customShaderId="????">
-     <Texture fileId="100050"/>
-     <CustomParameter name="alphaBlendStartEnd" value="70 75 0 0"/>
-     <CustomParameter name="cellSizeTerrainSizeScaleXZScaleY" value="16 1024 2 255"/>
+```xml
+<Material name="seasons_mask_mat" materialId="100610" ambientColor="1 1 1" customShaderId="????">
+    <Texture fileId="100050"/>
+    <CustomParameter name="alphaBlendStartEnd" value="70 75 0 0"/>
+    <CustomParameter name="cellSizeTerrainSizeScaleXZScaleY" value="16 1024 2 255"/>
+</Material>
+<Material name="seasons_empty_mat" materialId="100611" diffuseColor="1 1 1 1" ambientColor="1 1 1">
+    <CustomParameter name="dummyStartEnd" value="0 0 0 0"/>
 </Material>
 ```
 - Insert the following at the end of `<Layers>`:
-```
-<FoliageMultiLayer densityMapId="100041" numChannels="5" numTypeIndexChannels="0">`
-     <FoliageSubLayer name="SeasonsSnowMask" numDensityMapChannels="1" materialId="10008" cellSize="8" viewDistance="80" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>
+```xml
+<FoliageMultiLayer densityMapId="100051" numChannels="5" numTypeIndexChannels="0">`
+    <FoliageSubLayer name="ssSnowMask"  densityMapChannelOffset="0" numDensityMapChannels="1" materialId="431" cellSize="8" viewDistance="80" objectMask="16711935" decalLayer="0" atlasSize="1" atlasOffsets="1 0" numBlocksPerUnitDefault="1.8" numBlocksPerUnitMin="1.8" numBlocksPerUnitMax="1.8" width="0.8" height="0.3" widthVariance="0.1" heightVariance="0.1" horizontalPositionVariance="0.3" blockShapeId="1"/>
+    <FoliageSubLayer name="ssTempMask" materialId="100611" densityMapChannelOffset="1" numDensityMapChannels="1" cellSize="8" viewDistance="0"  terrainOffset="0.0" objectMask="0" atlasSize="1" numBlocksPerUnit="0" width="0" widthVariance="0" heightVariance="0" horizontalPositionVariance="0" height="0" />
+    <FoliageSubLayer name="ssReserved1" materialId="100611" densityMapChannelOffset="2" numDensityMapChannels="1" cellSize="8" viewDistance="0"  terrainOffset="0.0" objectMask="0" atlasSize="1" numBlocksPerUnit="0" width="0" widthVariance="0" heightVariance="0" horizontalPositionVariance="0" height="0" />
+    <FoliageSubLayer name="ssReserved2" materialId="100611" densityMapChannelOffset="3" numDensityMapChannels="2" cellSize="8" viewDistance="0"  terrainOffset="0.0" objectMask="0" atlasSize="1" numBlocksPerUnit="0" width="0" widthVariance="0" heightVariance="0" horizontalPositionVariance="0" height="0" />
 </FoliageMultiLayer>
 ```
 
@@ -80,3 +82,4 @@ There are 4 console commands for testing your map:
 - `ssAddSnow` adds a layer of snow
 - `ssRemoveSnow` removes a layer of snow
 - `ssResetSnow` removes all snow on the map
+- `ssSetVisuals <season>` sets the visual season, where <season> is autumn, summer, winter, spring.
