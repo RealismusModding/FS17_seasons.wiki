@@ -49,6 +49,7 @@ The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, s
 ```
 
 - Now, in Giants Editor, use terrain foliage paint mode to paint windrowfoliage wherever snow must NOT appear (roads, inside buildings) (it appears in list as SeasonsSnowMask).
+- *Note:* make sure you only paint the first layer (ssSnowMask). All other layers *must* remain empty.
 - Save in Giants Editor before launching the game
 - Rename invisible_mask_diffuse to invisible_mask_diffuse1 (to switch off the 'windrow paint')
 - Rename invisible_mask_diffuse0 to invisibe_mask_diffuse (to switch on 'invisible texture' )
