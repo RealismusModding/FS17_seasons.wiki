@@ -10,6 +10,16 @@ If you would like to add your own animals and growth data for your map, then you
 
 ### Texture Replacements
 TODO
+The texture replacement (Replace Visuals) system is a powerful system to replace textures dependent on the season. It is used to replace grass and foliage (grasses).
+
+*Note:* Even though it is season dependent, the autumn, spring and winter textures might be shown earlier or later, depending on the temperatures. The trees could be bare for longer after winter if the temperatures have been too cold.
+
+To be able to replace textures in the game, the textures need to be loaded into materials. To keep them around they have to be bound to a shape. At last there is an XML file that defines what shapes are used as replacement in each season.
+It is easiest to take a look at the files in the `data/` and `resources/` folders to get an idea.
+
+Like any other XML-part we have in Seasons, there are two ways to get new replacement visuals in the game: by adding it to the map or by making a separate mod. Ideally, a map maker incorporates it into the map. If that has not been done it is possible to make a Seasons Texture Mod (STM), as can be found on our GitHub for a couple of popular maps.
+
+
 
 ### Snow Mask
 *Note:* This section has been updated with a new snow system. If you convert from the old, remove all old xml from your map and start anew. You can rename your existing snowmask file (gdm) to `seasons_density.gdm` (or grle) and it should keep working.
