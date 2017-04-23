@@ -24,10 +24,13 @@ Like any other XML-part we have in Seasons, there are two ways to get new replac
 ### Snow Mask
 *Note:* This section has been updated with a new snow system. If you convert from the old, remove all old xml from your map and start anew. You can rename your existing snowmask file (gdm) to `seasons_density.gdm` (or grle) and it should keep working.
 
-The snow mask will keep snow from falling inside sheds, houses, rivers and on model roads. It is important that you supply a snow mask so that Seasons can use snow up to 0.5 meter. (It will otherwise default to 0.06m. See the FAQ)
-The mask is a new foliage layer named `SeasonsSnowMask`. Everywhere you paint, snow will not fall.
+The snow mask will keep snow from falling inside sheds, houses, rivers and on model roads. The snow mask is also used to determine if an object is 'inside' our 'outside', for example with bales and vehicles.
+It is important that you supply a snow mask so that Seasons can use snow up to 0.5 meter. (It will otherwise default to 0.06m. See the F.A.Q.)
+The mask is a new foliage layer named `ssSnowMask`. Everywhere you paint, snow will not fall.
 
-- Copy the three texture files invisible_mask_diffuse, invisible_mask_diffuse0, and SeasonsSnowMask_density into your map01 folder.
+There are also some other layers that we use for other purposes or for the future.
+
+- Copy the three texture files invisible_mask_diffuse, invisible_mask_diffuse0, and seasons_density into your map01 folder.
 - The code to use is also supplied in the map01.i3d file.
 - Insert the following two lines under `<Files>`:
 
