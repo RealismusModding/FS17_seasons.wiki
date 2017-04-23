@@ -61,7 +61,7 @@ There are also some other layers that we use for other purposes or for the futur
 </FoliageMultiLayer>
 ```
 
-- Now, in Giants Editor, use terrain foliage paint mode to paint windrowfoliage wherever snow must NOT appear (roads, inside buildings) (it appears in list as SeasonsSnowMask).
+- Now, in Giants Editor, use terrain foliage paint mode to paint windrowfoliage wherever snow must NOT appear (roads, inside buildings) (it appears in list as ssSnowMask).
 - *Note:* make sure you only paint the first layer (ssSnowMask). All other layers *must* remain empty.
 - Save in Giants Editor before launching the game
 - Rename invisible_mask_diffuse to invisible_mask_diffuse1 (to switch off the 'windrow paint')
