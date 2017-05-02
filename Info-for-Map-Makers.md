@@ -90,9 +90,9 @@ If you don't want drivable lakes, only add the object, no collision and don't le
 ### Custom weather
 It is possible to supply a custom seasons_weather.xml with the map. In the 12 periods (period 1 = early spring, period 12 = late winter), there are three temperatures values to be specified (min, mode, max). Min and max values are not used at the moment, but needs to be given. The mode of the temperature is monthly average daily maximum temperature. So if you take the average of the daily high temperature for all days in January in your 20-30 you get the value for mode for January.
 
-probRain is the daily average probability of occurrence for rain
-probClouds is the daily average probability of occurrence for overcast and has per definition to be higher than probRain
-mu and sigma are mean and standard deviation for a probability distribution that is used to determine the duration of a rain event.
+`probRain` is the daily average probability of occurrence for rain
+`probClouds` is the daily average probability of occurrence for overcast and has per definition to be higher than probRain
+`mu` and `sigma` are mean and standard deviation for a probability distribution that is used to determine the duration of a rain event.
 
 ### Adding season-based objects
 It is possible to add objects that are only visible in one or more seasons, by using the SeasonAdmirer object. 
