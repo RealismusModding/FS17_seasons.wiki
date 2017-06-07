@@ -34,9 +34,9 @@ A: Yes, but in a very rudimentary manner at this point in time. Any non-default 
 A: There are 12 growth periods during a year. A year is made up of 4 seasons. Therefore each season has 3 growth periods. We do not consider these as months. Instead, we think of them as early, mid and late periods of a season. So, spring would be broken up into early spring, mid spring and late spring. Most crops can be planted in spring and they will grow. Crops planted in the summer will not grow and will die, except for grass, poplar and oilseed radish. These can be planted any time except for when the soil is frozen. No growth happens during winter. Any crops left that should have been harvested in summer or autumn will wither and die at the beginning of winter.  
 
 ## Q: What are the growth patterns for all crops? If I plant crop x in season y when will it be ready to harvest?
-A: Seb: WIP, to be answered soon.
+A: Please refer to the Seasons growth calendar in the game (Alt + S)
 
-## Q: How does season length work with the growth periods
+## Q: How does season length work with the growth transitions?
 A: Season length can be set to 3, 6, 9 or 12 days. So, if season length is set to 3 days, that means early season will be day 1, mid will be day 2 and late will 3. 
 
 Season length 6 days - early: [days 1-2] mid: [days 3-4] late: [days 5-6]
