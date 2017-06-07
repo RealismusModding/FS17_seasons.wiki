@@ -4,9 +4,7 @@ If you have activated the Seasons mod on an existing save game, you will be prom
 
 Vanilla growth is completely disabled. The mod controls all growth of fruits, including pine trees, which take 5 years to become fully grown and harvestable after 2 years.
 
-The year is broken up into 12 transitions. Each season has 3 transitions. They are called early, mid and late.  
-
-The new growth system follows real life as much as possible.
+A year is broken up into 12 transitions. Each season has 3 transitions. They are called early, mid and late and the new growth system follows real life as much as possible.
 
 The following crops can be planted in late summer: canola (rape), grass, poplar
 The following crops can be planted in autumn: canola (rape), barley and wheat, grass, poplar
@@ -15,7 +13,9 @@ All crops can be planted throughout spring, except soybeans and sunflowers, whic
 There is a planting and harvesting calendar included in the Seasons menu as a handy reference (Alt + S)
 -- insert picture of calendar
 
-Winter will wither certain crops grass will be knocked back to stage 2 in the winter
+Winter will wither certain crops grass will be knocked back to stage 2 in the winter. If you plant crops in a transition that is not within the planting window in the calendar, it will die. Another factor which determines whether your crops will germinate is the germination temperature of crops and the current soil temperature. The germination temperature for all crops can be seen in the Seasons menu and the current soil temperature is shown in the HUD. If the soil temperature if below the germination temperature, then the sown crops will not germinate. They will not die though as long as you are within the planting window. For example, spring barley has a planting window of early, mid and late spring. So, if you plant barley in early spring, but the soil temperature is too low, it will only grow in mid or late spring, or in the worst case, in early summer. 
+
+Crops, except for grass, are not only harvestable in the final stage, unlike in vanilla. The final stage of growth is represented by the first harvestable stage in the growth overview screen in the Esc menu. As soon as you see a crop reach the first harvestable stage, it means the crop is ready is harvest - it is the final stage.
 
 - Crop growth duration is much, much longer: for some crops more than half a year
 - Growth is adjusted to match real life life as much as possible - for example, crops will not grow if planted at the wrong time of the year
