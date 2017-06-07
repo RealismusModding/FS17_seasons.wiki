@@ -1,8 +1,13 @@
 The weather system in the game has been adjusted to suit each season. In general the winters are cold, the autumn is wet, while the summers are warm and with less chance of rain. The weather when using the Seasons mod is generally based on weather data from southern UK, except that winters have been made colder. The weather can be customised by map makers, or other mods like for example our GEO mods. For further info, check out [further info for map makers](Info-for-Map-Makers)
 
+### Random weather effects
+For every day in the game the air temperature and weather is determined according to weather statistics. In the current version of the mod the weather forecast is very reliable and the forecast will not change. This is with one exception
+
 ### Soil temperature
 
 
+
+### Daylight
 
 
 *Note*: The extra weather effects, such as snow, will work on any map, but for the full gameplay experience, we highly recommend you to play on maps that have been optimised for seasons.
