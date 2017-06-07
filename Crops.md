@@ -4,7 +4,7 @@ If you have activated the Seasons mod on an existing save game, you will be prom
 
 Vanilla growth is completely disabled. The mod controls all growth of fruits, including pine trees, which take 5 years to become fully grown and harvestable after 2 years.
 
-A year is broken up into 12 transitions. Each season has 3 transitions. They are called early, mid and late and the new growth system follows real life as much as possible.
+A year is broken up into 12 transitions. Each season has 3 transitions. They are called early, mid and late and the new growth system follows real life as much as possible, so crops can only be planted and harvested at certain times of the year. 
 
 The following crops can be planted in late summer: canola (rape), grass, poplar
 The following crops can be planted in autumn: canola (rape), barley and wheat, grass, poplar
@@ -17,9 +17,8 @@ Winter will wither certain crops grass will be knocked back to stage 2 in the wi
 
 Crops, except for grass, are not only harvestable in the final stage, unlike in vanilla. The final stage of growth is represented by the first harvestable stage in the growth overview screen in the Esc menu. As soon as you see a crop reach the first harvestable stage, it means the crop is ready is harvest - it is the final stage.
 
-- Crop growth duration is much, much longer: for some crops more than half a year
-- Growth is adjusted to match real life life as much as possible - for example, crops will not grow if planted at the wrong time of the year
-- Winter and spring crops are possible now. Some crops can be planted in autumn (barley, wheat and canola) and in spring and will reach harvestable stage by the summer. Some crops can only be planted at certain times of the year.
+
+
 - Growth is configurable and can be changed by map makers to suit their map
 - Germination of planted crops will only occur if the soil temperatures rise above the germination temperature.
 - Swaths will reduce over time.
