@@ -17,16 +17,13 @@ Winter will wither certain crops grass will be knocked back to stage 2 in the wi
 
 Crops, except for grass, are not only harvestable in the final stage, unlike in vanilla. The final stage of growth is represented by the first harvestable stage in the growth overview screen in the Esc menu. As soon as you see a crop reach the first harvestable stage, it means the crop is ready is harvest - it is the final stage.
 
+Custom fruits are handled gracefully by using barley's growth patterns. Map makers can choose to modify the growth patterns of vanilla fruits and also make the mod aware of custom fruits by supplying custom growth patterns for them. Also, Seaons Geo Mods can supply their own growth patterns.
 
-
-- Growth is configurable and can be changed by map makers to suit their map
-- Germination of planted crops will only occur if the soil temperatures rise above the germination temperature.
-- Swaths will reduce over time.
 - Grass bales will rot and disappear after two days.
 - Hay and straw bales exposed to rain will start to rot so keep them inside.
 - Wrapped bales needs time to ferment before they are turned into silage
 - Treshing can only be done when moisture content of the crop is sufficiently low. After rain the crop needs time and sunny weather to dry. Moist summer nights can also occur.
-- Custom fruits are handled gracefully by using barley's growth patterns. Map makers can choose to modify the growth patterns of vanilla fruits and also make the mod aware of custom fruits by supplying custom growth patterns for them
+- 
 - Plants are only harvestable in the final growth stage, except for poplar, oilseedradish, sugarbeet and potato. Min forage growth state has not been modified
 - Using a tedder when crops are wet or when it is raining, leaves wet grass, not dry grass.
 
