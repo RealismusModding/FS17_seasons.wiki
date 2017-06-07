@@ -6,6 +6,8 @@ Vanilla growth is completely disabled. The mod controls all growth of fruits, in
 
 The year is broken up into 12 transitions. Each season has 3 transitions. They are called early, mid and late.  
 
+The new growth system follows real life as much as possible.
+
 The following crops can be planted in late summer: canola (rape), grass, poplar
 The following crops can be planted in autumn: canola (rape), barley and wheat, grass, poplar
 All crops can be planted throughout spring, except soybeans and sunflowers, which can only be planted in mid spring and late spring. 
@@ -13,11 +15,8 @@ All crops can be planted throughout spring, except soybeans and sunflowers, whic
 There is a planting and harvesting calendar included in the Seasons menu as a handy reference (Alt + S)
 -- insert picture of calendar
 
+Winter will wither certain crops grass will be knocked back to stage 2 in the winter
 
-
-
-- Winter kills certain crops
-- Grass is knocked back to stage 2 in the winter
 - Crop growth duration is much, much longer: for some crops more than half a year
 - Growth is adjusted to match real life life as much as possible - for example, crops will not grow if planted at the wrong time of the year
 - Winter and spring crops are possible now. Some crops can be planted in autumn (barley, wheat and canola) and in spring and will reach harvestable stage by the summer. Some crops can only be planted at certain times of the year.
