@@ -15,3 +15,7 @@ The prices of some produce, which normally would not be sold by a farm, have bee
 ### Helper Wages
 
 The wages have been changed to fit the new economy system and the concept of seasons and years. Effectively, this means that wages are reduced, but also the concept of overtime has been introduced. On weekdays between 6AM and 6PM normal wage rate applies. Outside of those times, you will pay 150% of the normal rate. Therefore it pays to make sure you are using your workers efficiently, especially when you have just started and money may be tight.
+
+### Income from missions
+
+The income you get from performing missions has been reduced compared to vanilla as we thought they were too profitable. In this case we have not reduced the income to realistic wages as this would destroy gameplay. There is no longer a time bonus for performing the missions quicker as either you have done the work or not. 
