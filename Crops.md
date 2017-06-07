@@ -1,7 +1,21 @@
-WIP
-- At the beginning of a new game, the mod will reset all fields to the harvested stage. This is to simulate the fact that you just bought the farm and the fields haven't been worked since the last harvest.
-- Using the mod on an existing save game is not recommended, but it is supported. The mod will prompt if you wish to reset all fields in this situation.
-- Vanilla growth is completely disabled. The mod controls all growth of fruits, including pine trees (5 years to fully grown, harvestable after 2 years)
+At the beginning of a new game, the mod will reset all fields to the harvested stage. This is to simulate the fact that you just bought the farm and the fields haven't been worked since the last harvest.
+
+If you have activated the Seasons mod on an existing save game, you will be prompted if you wish to reset all fields in this situation. We highly recommend to start a new game though.
+
+Vanilla growth is completely disabled. The mod controls all growth of fruits, including pine trees, which take 5 years to become fully grown and harvestable after 2 years.
+
+The year is broken up into 12 transitions. Each season has 3 transitions. They are called early, mid and late.  
+
+The following crops can be planted in late summer: canola (rape), grass, poplar
+The following crops can be planted in autumn: canola (rape), barley and wheat, grass, poplar
+All crops can be planted throughout spring, except soybeans and sunflowers, which can only be planted in mid spring and late spring. 
+
+There is a planting and harvesting calendar included in the Seasons menu as a handy reference (Alt + S)
+-- insert picture of calendar
+
+
+
+
 - Winter kills certain crops
 - Grass is knocked back to stage 2 in the winter
 - Crop growth duration is much, much longer: for some crops more than half a year
