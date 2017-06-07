@@ -1,3 +1,3 @@
-Hud blah blah
+<insert image here>
 
 [Next](Weather)
