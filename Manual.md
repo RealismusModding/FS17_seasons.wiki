@@ -2,7 +2,7 @@
 * [Hud Overview](Hud-Overview)
 * [Weather](Weather)
 * [Crops](Crops)
-* [Grass / Bales] (Grass / Bales)
+* [Grass and Bales] (Grass and Bales)
 * [Animals](Animals)
 * [Vehicles](Vehicles)
 * [Economy](Economy)
