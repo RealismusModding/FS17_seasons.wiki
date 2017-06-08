@@ -1,4 +1,9 @@
-WIP
+A new maintenance system has been implemented which requires you to repair vehicles manually. Equipment and implements are maintained automatically. When you are inside a vehicle the bottom of the F1 menu shows the number of hours or days until a service is required, whichever comes first. Repairing a vehicle can be done at the vehicle workshop. Using the dealer workshop will cost you a bit more to simulate extra labour charges. Tool box mods that act like a workshop are compatible and can be used to repair your vehicles as well. 
+
+If a machine is not used much, then the maintenance fee will be much lower. If you don’t maintain your vehicle, it may struggle to start, or cut out when working. After a while it may not start at all to simulate a catastrophic failure. 
+
+When snow falls tippers and shovels fill up, so you should put them in a shed (when the map has a Seasons mask) or activate the cover.
+
 
 ## Q: I pay much less for machinery upkeep now. Why is that?
 A: The machinery upkeep system has been changed and is now based on real data for the operating costs of agricultural machinery. By using this mod you will pay a low daily interest and tax as basis for the machinery upkeep. In addition you will be required to do maintenance twice a year or every 30 engine hours for any motorised machinery to avoid an increase in machinery upkeep. 
@@ -12,14 +17,3 @@ A: Motorised machinery with overdue maintenance might break down. The longer you
 ## Q: I see the sell price of the machinery is different than it used to be. How is the sell price determined?
 A: The sell price of the machinery is revised in the mod and based on actual data for depreciation of value of agricultural machinery. The model has been benchmarked towards advertised machinery. Note that machinery requiring maintenance will have lower sell value. Operating hours are now more important for the sell price than the age of the machinery. 
 
-
-### Maintenance
-- Age in maintenance GUI is now days since last repair
-- New maintenance algorithm with repair, maintenance and taxes
-- Keep your machine clean to lower daily maintenance costs
-- Machine not used? Pay less
-- You can repair your vehicles at the vehicle workshop (placeable or on the map). It is more expensive at the dealer
-- If you don't maintain your vehicle, starting of the vehicle takes longer, and after a while it may not start at all
-  - Currently there is no way to fix a completely broken vehicle: you can't drive it to a shop and resetting won't un-break it
-
-When snow falls, tippers and shovels fill up. Put them in a shed (when the map has a snow mask) or activate the cover.
