@@ -17,6 +17,8 @@ Winter will wither certain crops grass will be knocked back to stage 2 in the wi
 
 Crops, except for grass, are not only harvestable in the final stage, unlike in vanilla. The final stage of growth is represented by the first harvestable stage in the growth overview screen in the Esc menu. As soon as you see a crop reach the first harvestable stage, it means the crop is ready is harvest - it is the final stage. Harvesting can only be done when moisture content of the crop is sufficiently low. After rain the crop needs time and sunny weather to dry. Moist summer nights can also occur when it will be impossible to harvest. This feature can be switched off by going to the Seasons menu (`Alt + S`) and then going to the settings tab (Crop Moisture)
 
+Spraying, or spreading, fertiliser can now only be done in the initial growing stages. 
+
 Custom fruits are handled gracefully by using barley's growth patterns. Map makers can choose to modify the growth patterns of vanilla fruits and also make the mod aware of custom fruits by supplying custom growth patterns for them. Also, Seasons Geo Mods can supply their own growth patterns.
 
 ## Q: My crops keep disappearing?!
