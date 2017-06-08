@@ -10,8 +10,7 @@ General activities for each season:
 
 Winters are especially hard because you will not be able to mow any grass for your animals. All their food must come from hay bales you already made.
 
-wip - Winters have longer nights than summers. In the winter it might be light only 8 hours while in summer it is near 17 hours.
-
+The lengths of days and nights have been adjusted to suit the seasons, so nights will be longer in the Winter than in the Summer. In Winter it might be light for only 8 hours while in Summer it is near 17 hours.
 
 ### Season Length
 
