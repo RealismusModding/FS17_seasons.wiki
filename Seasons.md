@@ -34,7 +34,7 @@ The Seasons mod touches almost all parts of the game. It will therefore conflict
 - Any mod that manipulates growth, e.g. SoilMod
 - Any mod that changes animals, e.g. Livestock Manager
 - Any 'season manager' type mods
-- Any mod that changes prices
+- Any mod that changes fruit prices, but this conflict will mostly be unnoticeable to the player
 
 There is an issue with the game when loading multiple map mods. Always only load the mod map you are going to play on and disable all maps in the mod selection screen.
 
